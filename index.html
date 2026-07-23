@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>TechStore</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>TechStore</h1>
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#products">Products</a>
+
+<a href="#about">About</a>
+
+<a href="#contact">Contact</a>
+
+<a href="#cart">
+🛒 Cart
+(<span id="cart-count">0</span>)
+</a>
+
+</nav>
+
+<button id="theme-btn">
+
+🌙 Dark Mode
+
+</button>
+
+</header>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div class="hero-text">
+
+<h2>
+
+Welcome to TechStore
+
+</h2>
+
+<p>
+
+Find the latest gadgets,
+electronics and fashion products.
+
+</p>
+
+<a href="#products">
+
+<button>
+
+Shop Now
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="controls">
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search Products...">
+
+<select id="category">
+
+<option value="All">
+
+All Categories
+
+</option>
+
+<option value="Electronics">
+
+Electronics
+
+</option>
+
+<option value="Fashion">
+
+Fashion
+
+</option>
+
+</select>
+
+<select id="sort">
+
+<option value="default">
+
+Sort By
+
+</option>
+
+<option value="priceLow">
+
+Price Low → High
+
+</option>
+
+<option value="priceHigh">
+
+Price High → Low
+
+</option>
+
+<option value="rating">
+
+Highest Rating
+
+</option>
+
+</select>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+<h2>
+
+Featured Products
+
+</h2>
+
+<div id="product-container">
+
+</div>
+
+</section>
+
+<!-- CART -->
+
+<section id="cart">
+
+<h2>
+
+Shopping Cart
+
+</h2>
+
+<div id="cart-items">
+
+</div>
+
+<h3>
+
+Total:
+₹<span id="total-price">0</span>
+
+</h3>
+
+<button id="clear-cart">
+
+Clear Cart
+
+</button>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>
+
+About Us
+
+</h2>
+
+<p>
+
+TechStore is an online shopping
+platform created using
+HTML, CSS and JavaScript.
+
+It demonstrates responsive
+design, local storage,
+filtering, sorting and
+dynamic DOM manipulation.
+
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>
+
+Contact Us
+
+</h2>
+
+<form id="contact-form">
+
+<input
+type="text"
+id="name"
+placeholder="Your Name">
+
+<input
+type="email"
+id="email"
+placeholder="Your Email">
+
+<textarea
+
+id="message"
+
+placeholder="Your Message">
+
+</textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+</form>
+
+<p id="form-message"></p>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 TechStore
+
+</p>
+
+</footer>
+
+<script src="script.js">
+
+</script>
+
+</body>
+
+</html>
